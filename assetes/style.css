@@ -1,0 +1,24 @@
+.carousel-item img{
+    height: 850px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card-img-top{
+    height: 600px;
+    object-fit: cover;
+}
+
+.card{
+    overflow: hidden;
+    border-radius: 12px; /* optional nice look */
+}
+
+.card img{
+    transition: transform 0.4s ease;
+}
+
+.card:hover img{
+    transform: scale(1.1);
+}
